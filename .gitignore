@@ -1,0 +1,22 @@
+# OS 생성 파일
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 에디터 설정
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 문서/개인파일
+*.doc
+*.docx
+*.pdf
+
+# 로그
+*.log
+
+# 환경 설정
+.env
+.env.local
